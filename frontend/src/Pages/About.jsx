@@ -34,17 +34,17 @@ const coreValues = [
 
 const advisors = [
   {
-    name: "Advisory Member 01",
+    name: "Bipul Tiwari",
     role: "Social Development Expert",
     initials: "AM",
   },
   {
-    name: "Advisory Member 02",
+    name: "Vinit Tiwari",
     role: "NGO Management Specialist",
     initials: "AM",
   },
   {
-    name: "Advisory Member 03",
+    name: "Guarav Mishra",
     role: "Community Development Expert",
     initials: "AM",
   },
